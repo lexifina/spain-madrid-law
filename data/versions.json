@@ -6566,6 +6566,20 @@
      "sha256": "5b6402ef86d2b3fe57eacf8eb6ecf81bb599ff5362ba135609efa8d1379ccc8b"
     }
    ]
+  },
+  {
+   "slug": "ley-2026-007",
+   "short": "Ley 7/2026, de 3 de noviembre",
+   "title": "Ley 7/2026, de 3 de noviembre, de Defensa del Contribuyente de la Comunidad de Madrid.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-26581",
+   "versions": [
+    {
+     "from": "2026-11-07",
+     "units": 33,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-26581",
+     "sha256": "4bc64ca771588c4112a4a559d0d5024191704020ea235192c0db264551a65399"
+    }
+   ]
   }
  ]
 }
