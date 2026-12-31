@@ -6580,6 +6580,20 @@
      "sha256": "4bc64ca771588c4112a4a559d0d5024191704020ea235192c0db264551a65399"
     }
    ]
+  },
+  {
+   "slug": "ley-2026-009",
+   "short": "Ley 9/2026, de 11 de noviembre",
+   "title": "Ley 9/2026, de 11 de noviembre, de la Abogacía General de la Comunidad de Madrid.",
+   "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2026-27423",
+   "versions": [
+    {
+     "from": "2026-11-19",
+     "units": 38,
+     "source_url": "https://www.boe.es/datosabiertos/api/legislacion-consolidada/id/BOE-A-2026-27423",
+     "sha256": "20a71ae4ca2427c620986ffec8a9bf841e55c8824fa82a84e4f7f8c2260b2ac7"
+    }
+   ]
   }
  ]
 }
