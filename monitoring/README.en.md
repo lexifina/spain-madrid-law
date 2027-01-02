@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Community of Madrid only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2027-01-01 06:08 UTC, BOE consolidated legislation, autonomous communities (open data): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 21 not published, 0 of them with no reason. Flags: `publish-lag`.
+**Last check:** 2027-01-02 08:59 UTC, BOE consolidated legislation, autonomous communities (open data): 13 addresses read; 0 added, 0 changed, 0 removed; no change; 21 not published, 0 of them with no reason. Flags: `publish-lag`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2027-01-01 06:08 UTC | no change | watched |
+| [BOE consolidated legislation, autonomous communities (open data)](https://www.boe.es/datosabiertos/api/api.php) | `estatuto-de-autonomia/`, `ley-*/`, `decreto-ley-*/`, `decreto-legislativo-*/`, `…` | daily | 2027-01-02 08:59 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2027-01-02 08:58](checks/2027-01.md#es-boe-autonomico-20270102t085855z) | boe-autonomico | 13 | 0 | 0 | 0 | 21 (0) | no change `publish-lag` | — |
 | [2027-01-01 06:08](checks/2027-01.md#es-boe-autonomico-20270101t060851z) | boe-autonomico | 13 | 0 | 0 | 0 | 21 (0) | no change `publish-lag` | — |
 | [2026-12-31 06:55](checks/2026-12.md#es-boe-autonomico-20261231t065505z) | boe-autonomico | 16 | 1 | 7 | 0 | 21 (0) | changes found `publish-lag` | [2](https://github.com/lexifina/spain-madrid-law/compare/0bf91a46b783...b61de2b50dc3) |
 | [2026-12-29 06:12](checks/2026-12.md#es-boe-autonomico-20261229t061235z) | boe-autonomico | 17 | 0 | 5 | 0 | 16 (0) | changes found `publish-lag` | [2](https://github.com/lexifina/spain-madrid-law/compare/fad3ce73e91c...8106087e71a2) |
@@ -160,8 +161,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-05 08:15](checks/2026-12.md#es-boe-autonomico-20261205t081542z) | boe-autonomico | 21 | 0 | 0 | 0 | 10 (0) | the check failed `publish-lag` | — |
 | [2026-12-05 06:30](checks/2026-12.md#es-boe-autonomico-20261205t063029z) | boe-autonomico | 22 | 0 | 6 | 0 | 10 (0) | the check failed `publish-lag` | — |
 | [2026-12-04 06:30](checks/2026-12.md#es-boe-autonomico-20261204t063036z) | boe-autonomico | 23 | 0 | 0 | 0 | 4 (0) | no change `publish-lag` `audit-disagrees` | — |
-| [2026-12-03 06:30](checks/2026-12.md#es-boe-autonomico-20261203t063002z) | boe-autonomico | 23 | 0 | 0 | 0 | 4 (0) | no change `publish-lag` `audit-disagrees` | — |
-| [2026-12-02 06:29](checks/2026-12.md#es-boe-autonomico-20261202t062912z) | boe-autonomico | 22 | 0 | 0 | 0 | 4 (0) | no change `publish-lag` | — |
 
 ## Check it yourself
 
